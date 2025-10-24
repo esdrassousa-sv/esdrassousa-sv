@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Esdras Sousa Silva
 
-<!--
-**esdrassousa-sv/esdrassousa-sv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Sistemas de Informação** no IFCE  
+💻 Focado em **Desenvolvimento Front-End**  
+🎨 Interessado em **UI/UX Design**  
+🚀 Sempre aprendendo e construindo novos projetos
 
-Here are some ideas to get you started:
+## 💡 Tecnologias e Ferramentas
+[![HTML Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)]()
+[![CSS Badge](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)]()
+[![JS Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)]()
+[![Python Badge](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)]()
+[![Figma Badge](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)]()
+[![Git Badge](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)]()
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Atualmente aprendendo
+- JavaScript avançado  
+- UI/UX Design  
+- Boas práticas de Front-End  
+
+## 🧩 Projetos em destaque
+- 🔗 [Site pessoal/portfólio](#) *(em desenvolvimento)*  
+- 🧠 [Desafio Front-End - Landing Page](#)  
+- 🐍 [Mini projeto em Python](#)
+
+## 📫 Como me encontrar
+- 💼 [LinkedIn](https://linkedin.com/in/teu-perfil)  
+- 📧 **esdras.sousa@email.com**
+
+> “Aprender, criar e evoluir com propósito — um código de cada vez.”
