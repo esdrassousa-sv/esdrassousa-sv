@@ -24,7 +24,7 @@
 - 🐍 [Mini projeto em Python](#)
 
 ## 📫 Como me encontrar
-- 💼 [LinkedIn](https://linkedin.com/in/teu-perfil)  
+- 💼 [LinkedIn](www.linkedin.com/in/esdras-sousa-sv)  
 - 📧 **esdras.sousa@email.com**
 
 > “Aprender, criar e evoluir com propósito — um código de cada vez.”
